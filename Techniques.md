@@ -68,3 +68,12 @@ Within the editor texture browser:
 - select "NormalMap" channel 
 - select "Use" 
 - close window 
+
+## Models
+
+I don't have any experience of importing and exporting models with SWAT4, but here are some pointers: 
+
+- http://www.gildor.org/news
+- http://cgig.ru/en/2010/12/game-3d-model-converting/
+- https://en.wikipedia.org/wiki/SWAT_4
+- http://induktio.net/wiki/Main_Page
