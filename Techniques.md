@@ -47,6 +47,8 @@ As mentioned previously, the Nvidia Photoshop plug-in can provide the bump/norma
 - Experiment with these values. The originals went bump crazy in places; ideally just pick out details that really need it. 
 - Bump/Normal Map needs to be saved as 24bit .tga, convention is "_norm" as end of file name. 
 
+NOTE: Photoshop 3D offers "Filter > 3D > Generate Nromal Map".
+
 ## Importing bump/normal maps
 
 Within the editor texture browser: 
